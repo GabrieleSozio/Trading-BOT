@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-11-30T14:31:43+01:00",
+  "session_date": "2026-11-30",
+  "capital_usd": 909.91,
+  "capital_simulated": true,
+  "tier": "micro",
+  "mode": "swing",
+  "available_usd": 529.15,
+  "free_slots": 1,
+  "orders": [
+    {
+      "ticker": "INTC",
+      "sector": "Technology",
+      "action": "buy",
+      "reference_price": 58.3,
+      "target_entry_price": 58.01,
+      "allocated_capital": 272.97
+    }
+  ]
+}
