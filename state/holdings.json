@@ -1,8 +1,11 @@
 {
-  "PFE": {
-    "opened_session_date": "2026-11-25"
+  "INTC": {
+    "opened_session_date": "2026-11-30"
   },
   "NFLX": {
     "opened_session_date": "2026-11-20"
+  },
+  "PFE": {
+    "opened_session_date": "2026-11-25"
   }
 }
