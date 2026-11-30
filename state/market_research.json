@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-11-30T14:31:35+01:00",
+  "session_date": "2026-11-30",
+  "universe_size": 44,
+  "capital_usd": 909.74,
+  "capital_simulated": true,
+  "tier": "micro",
+  "mode": "swing",
+  "max_price_per_share": 272.92,
+  "selected_by": "deterministico",
+  "ai_analysis": null,
+  "candidates": [
+    {
+      "ticker": "AFRM",
+      "sector": "Financials",
+      "last_price": 64.1753,
+      "prev_close": 61.875,
+      "gap_pct": 3.7177,
+      "premarket_volume": 34686,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0
+    },
+    {
+      "ticker": "ARM",
+      "sector": "Technology",
+      "last_price": 176.51,
+      "prev_close": 171.55,
+      "gap_pct": 2.8913,
+      "premarket_volume": 73257,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0
+    },
+    {
+      "ticker": "INTC",
+      "sector": "Technology",
+      "last_price": 58.5,
+      "prev_close": 57.4,
+      "gap_pct": 1.9164,
+      "premarket_volume": 3043804,
+      "trend": "Bullish",
+      "insider_buys": 1,
+      "insider_sells": 0,
+      "insider_buy_usd": 9709680.0
+    },
+    {
+      "ticker": "SMCI",
+      "sector": "Technology",
+      "last_price": 24.2,
+      "prev_close": 23.76,
+      "gap_pct": 1.8519,
+      "premarket_volume": 581373,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0
+    },
+    {
+      "ticker": "QCOM",
+      "sector": "Technology",
+      "last_price": 182.0619,
+      "prev_close": 179.27,
+      "gap_pct": 1.5574,
+      "premarket_volume": 36685,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0
+    },
+    {
+      "ticker": "AMZN",
+      "sector": "Consumer Discretionary",
+      "last_price": 257.69,
+      "prev_close": 254.12,
+      "gap_pct": 1.4048,
+      "premarket_volume": 506244,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0
+    }
+  ]
+}
