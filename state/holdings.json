@@ -1,8 +1,11 @@
 {
-  "PFE": {
-    "opened_session_date": "2026-11-25"
-  },
   "INTC": {
     "opened_session_date": "2026-11-30"
+  },
+  "SMCI": {
+    "opened_session_date": "2026-11-30"
+  },
+  "PFE": {
+    "opened_session_date": "2026-11-25"
   }
 }

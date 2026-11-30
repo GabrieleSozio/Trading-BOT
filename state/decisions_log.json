@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:30:08+01:00",
+  "updated_at": "2026-11-30T20:00:08+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1540,6 +1540,21 @@
         "entry": 57.95,
         "stop": 56.21,
         "target": 61.43,
+        "settore": "Technology",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "SMCI",
+      "date": "2026-11-30",
+      "opened_at": "2026-11-30T20:00:08+01:00",
+      "decision": "Selezione deterministica: scarto ?%, ingresso su ritracciamento.",
+      "meta": {
+        "entry": 23.78,
+        "stop": 23.07,
+        "target": 25.21,
         "settore": "Technology",
         "fascia": "micro",
         "azione": "buy"
