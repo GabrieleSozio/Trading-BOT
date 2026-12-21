@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:30:17+01:00",
+  "updated_at": "2026-12-21T17:44:07+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1571,6 +1571,21 @@
         "stop": 120.08,
         "target": 131.22,
         "settore": "Technology",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "GOOGL",
+      "date": "2026-12-21",
+      "opened_at": "2026-12-21T17:44:07+01:00",
+      "decision": "Gap +3.59% tra i piu' forti della lista, abbinato a volume pre-market elevato (~1.9M), il piu' convincente in termini di partecipazione reale. Mega-cap liquida in Communication Services con trend rialzista: adatta a tenere la posizione overnight con minor rischio di gap-fill rispetto ai nomi sottili. Nessun insider sell.",
+      "meta": {
+        "entry": 291.21,
+        "stop": 282.47,
+        "target": 308.68,
+        "settore": "Communication Services",
         "fascia": "micro",
         "azione": "buy"
       },
