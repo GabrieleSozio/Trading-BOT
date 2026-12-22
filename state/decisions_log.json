@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:53:07+01:00",
+  "updated_at": "2026-12-22T17:55:08+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1601,6 +1601,21 @@
         "stop": 25.42,
         "target": 27.78,
         "settore": "Health Care",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "NFLX",
+      "date": "2026-12-22",
+      "opened_at": "2026-12-22T17:55:08+01:00",
+      "decision": "Volume pre-market di gran lunga il piu' alto del paniere (2.6M), trend bullish e gap +0.57% con partecipazione reale. Settore Communication Services dinamico: la combinazione di liquidita' e trend solido offre migliore probabilita' di continuazione oltre la notte senza gap climax isolato.",
+      "meta": {
+        "entry": 63.12,
+        "stop": 61.23,
+        "target": 66.91,
+        "settore": "Communication Services",
         "fascia": "micro",
         "azione": "buy"
       },
