@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:44:07+01:00",
+  "updated_at": "2026-12-22T15:53:07+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1586,6 +1586,21 @@
         "stop": 282.47,
         "target": 308.68,
         "settore": "Communication Services",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "PFE",
+      "date": "2026-12-22",
+      "opened_at": "2026-12-22T15:53:07+01:00",
+      "decision": "Incluso con size/convinzione minore: volume molto elevato (797k) e gap +1.00%, piu' sostanzioso dei tentativi precedenti. Lo storico misto impone cautela, ma il gap stavolta e' piu' ampio del falso segnale passato; richiedere tenuta sopra apertura prima di consolidare la posizione.",
+      "meta": {
+        "entry": 26.2,
+        "stop": 25.42,
+        "target": 27.78,
+        "settore": "Health Care",
         "fascia": "micro",
         "azione": "buy"
       },
