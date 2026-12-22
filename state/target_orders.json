@@ -1,36 +1,20 @@
 {
-  "generated_at": "2026-12-21T14:32:11+01:00",
-  "session_date": "2026-12-21",
-  "capital_usd": 1281.35,
+  "generated_at": "2026-12-22T14:31:58+01:00",
+  "session_date": "2026-12-22",
+  "capital_usd": 1055.2,
   "capital_simulated": true,
   "tier": "micro",
   "mode": "swing",
-  "available_usd": 1281.35,
-  "free_slots": 3,
+  "available_usd": 413.76,
+  "free_slots": 1,
   "orders": [
     {
-      "ticker": "GOOGL",
+      "ticker": "NFLX",
       "sector": "Communication Services",
       "action": "buy",
-      "reference_price": 292.76,
-      "target_entry_price": 291.3,
-      "allocated_capital": 384.4
-    },
-    {
-      "ticker": "ORCL",
-      "sector": "Technology",
-      "action": "buy",
-      "reference_price": 124.49,
-      "target_entry_price": 123.87,
-      "allocated_capital": 384.4
-    },
-    {
-      "ticker": "AMZN",
-      "sector": "Consumer Discretionary",
-      "action": "buy",
-      "reference_price": 267.52,
-      "target_entry_price": 266.18,
-      "allocated_capital": 384.4
+      "reference_price": 63.06,
+      "target_entry_price": 62.74,
+      "allocated_capital": 316.56
     }
   ]
 }
