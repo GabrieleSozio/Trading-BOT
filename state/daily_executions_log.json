@@ -1,31 +1,8 @@
 {
-  "session_date": "2026-12-22",
-  "opening_balance": 99945.01,
-  "closing_balance": 99946.81,
+  "session_date": "2026-12-23",
+  "opening_balance": 99948.07,
+  "closing_balance": 99950.76,
   "kill_switch_triggered": false,
-  "events": [
-    {
-      "ts": "2026-12-22T15:53:07+01:00",
-      "type": "ORDER_SUBMITTED",
-      "ticker": "PFE",
-      "alpaca_order_id": "477deb35-1cf6-491c-880a-b227e0958aeb",
-      "qty": 7,
-      "entry": 26.205,
-      "stop_loss": 25.42,
-      "take_profit": 27.78,
-      "tif": "gtc"
-    },
-    {
-      "ts": "2026-12-22T17:55:08+01:00",
-      "type": "ORDER_SUBMITTED",
-      "ticker": "NFLX",
-      "alpaca_order_id": "db22bae7-99fe-44ae-86cc-9426c38897c8",
-      "qty": 3,
-      "entry": 63.125,
-      "stop_loss": 61.23,
-      "take_profit": 66.91,
-      "tif": "gtc"
-    }
-  ],
-  "last_tick_at": "2026-12-22T21:59:02+01:00"
+  "events": [],
+  "last_tick_at": "2026-12-23T21:46:02+01:00"
 }
