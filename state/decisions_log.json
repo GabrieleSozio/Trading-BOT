@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:55:08+01:00",
+  "updated_at": "2026-12-26T10:00:42+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1514,7 +1514,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": 6.02,
+        "pl_usd": 10.5,
+        "r_multiple": 2.02,
+        "alpha_pct": -0.23,
+        "benchmark_pct": 6.25,
+        "closed_by": "target"
+      },
+      "lesson": "La direzione era corretta ma l'alpha e' leggermente negativo (-0.23%): abbiamo catturato praticamente il beta del mercato senza aggiungere valore, pur centrando il target con un buon rapporto rischio/rendimento (+2.02R). La logica dell'ingresso su ritracciamento ha tenuto sul piano della gestione del rischio, ma la tesi di selezione non ha prodotto sovraperformance rispetto all'indice, segno che il titolo scelto si muoveva in sincronia col mercato anziche' distinguersi. La lezione: prima di entrare, misurare la correlazione attesa con l'indice e pretendere una tesi idiosincratica esplicita, altrimenti si replica il beta assumendo rischio specifico non remunerato.",
+      "closed_at": "2026-12-26T10:00:18+01:00"
     },
     {
       "ticker": "PFE",
@@ -1529,7 +1539,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": -2.91,
+        "pl_usd": -5.77,
+        "r_multiple": -1.01,
+        "alpha_pct": -0.22,
+        "benchmark_pct": -2.69,
+        "closed_by": "stop"
+      },
+      "lesson": "La direzione era di fatto neutra: con alpha di -0.22% il titolo ha replicato l'indice senza aggiungere valore, quindi la selezione non ha prodotto il vantaggio atteso. L'idea dell'ingresso su ritracciamento ha retto come logica di timing, ma ha ceduto la parte di selezione deterministica basata su uno scarto rimasto indefinito ('?%'), che non ha mai giustificato il rischio assunto fino allo stop a -1.01R. La decisione non era irragionevole ma era sottospecificata: la prossima volta non aprire una posizione finche' la soglia di scarto non e' un numero esplicito e verificabile ex-ante, altrimenti il setup resta indistinguibile dal beta puro.",
+      "closed_at": "2026-12-26T10:00:25+01:00"
     },
     {
       "ticker": "INTC",
@@ -1544,7 +1564,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": 4.99,
+        "pl_usd": 11.68,
+        "r_multiple": 1.27,
+        "alpha_pct": 4.15,
+        "benchmark_pct": 0.84,
+        "closed_by": "target"
+      },
+      "lesson": "La direzione era corretta: l'alpha di +4.15% conferma che la selezione ha battuto l'indice in modo netto, non per semplice beta di mercato. Ha tenuto l'impianto dell'ingresso su ritracciamento, che ha permesso un buon rapporto rischio/rendimento chiuso a +1.27R sul target, mentre la parte debole resta la soglia di scarto lasciata indefinita, segno che il criterio deterministico non era pienamente specificato. La lezione: fissare numericamente la soglia di scarto prima dell'ingresso, cosi' che la prossima selezione simile sia replicabile e verificabile senza margini discrezionali.",
+      "closed_at": "2026-12-26T10:00:31+01:00"
     },
     {
       "ticker": "SMCI",
@@ -1559,7 +1589,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": 5.88,
+        "pl_usd": 16.8,
+        "r_multiple": 1.87,
+        "alpha_pct": 5.04,
+        "benchmark_pct": 0.84,
+        "closed_by": "target"
+      },
+      "lesson": "La direzione era corretta: +5.04% di alpha sull'indice confermano che l'edge era reale e non un semplice trascinamento del mercato, con uscita pulita a target a +1.87R. Ha tenuto l'impianto dell'ingresso su ritracciamento, che ha offerto un punto a rischio contenuto e rapporto rischio/rendimento favorevole; la parte piu' debole resta la selezione a soglia di scarto non esplicitata, che rende difficile replicare il filtro in modo deterministico. Per la prossima analisi simile: fissare e annotare numericamente la soglia di scarto usata nella selezione, cosi' da poter verificare a posteriori se l'alpha dipende dal filtro o dal timing d'ingresso.",
+      "closed_at": "2026-12-26T10:00:36+01:00"
     },
     {
       "ticker": "ORCL",
@@ -1574,7 +1614,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": -4.57,
+        "pl_usd": -16.87,
+        "r_multiple": -1.9,
+        "alpha_pct": -4.19,
+        "benchmark_pct": -0.38,
+        "closed_by": "stop"
+      },
+      "lesson": "La direzione era sbagliata: alpha -4.19% e uscita in stop a -1.90R confermano che il setup non ha funzionato, non si tratta di semplice sfortuna di mercato. L'intuizione sul volume assoluto elevato ha ceduto perche' il volume alto da solo non distingue accumulazione da distribuzione, mentre la condizione di 'tenuta sopra l'apertura' si e' rivelata un filtro troppo debole per invalidare uno storico gia' negativo. La prossima volta subordino l'ingresso non al volume grezzo ma alla sua qualita' direzionale, e non riabilito un titolo con storico negativo solo perche' presenta il gap piu' ampio della sessione.",
+      "closed_at": "2026-12-26T10:00:42+01:00"
     },
     {
       "ticker": "GOOGL",
