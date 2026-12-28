@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-28T14:30:42+01:00",
+  "session_date": "2026-12-28",
+  "universe_size": 44,
+  "capital_usd": 577.52,
+  "capital_simulated": true,
+  "tier": "micro",
+  "mode": "swing",
+  "max_price_per_share": 173.26,
+  "selected_by": "AI (Claude)",
+  "ai_analysis": "Il paniere e' debole: gap tutti sotto l'1%, volumi pre-market modesti tranne CSX, e nessun catalizzatore idiosincratico evidente. L'esperienza passata e' negativa su KO (insider selling + bassa volatilita' = probabilita' +6% remota), T (volume cronicamente basso, gap senza benzina) e PFE (replica il beta senza alpha). CSX e' l'unico con volume convincente (780k, nettamente superiore agli altri) e settore Industrials che puo' sostenere un trend multi-day. La richiesta di 6 candidati non e' soddisfabile con soli 4 titoli disponibili; seleziono quindi i piu' difendibili ordinati per qualita', ma solo CSX ha un setup realmente promettente. Dato lo storico, KO e T andrebbero idealmente scartati; li includo solo perche' la lista e' limitata, con convinzione minima.",
+  "candidates": [
+    {
+      "ticker": "CSX",
+      "sector": "Industrials",
+      "last_price": 49.66,
+      "prev_close": 49.51,
+      "gap_pct": 0.303,
+      "premarket_volume": 780023,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0,
+      "ai_rationale": "Unico titolo con volume pre-market davvero convincente (780k, oltre 4x gli altri), trend bullish e settore Industrials capace di sostenere movimenti multi-day. Miglior candidato per tenuta overnight e prosecuzione del trend."
+    },
+    {
+      "ticker": "PFE",
+      "sector": "Health Care",
+      "last_price": 26.73,
+      "prev_close": 26.71,
+      "gap_pct": 0.0749,
+      "premarket_volume": 171166,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 0,
+      "insider_buy_usd": 0,
+      "ai_rationale": "Gap minimo ma trend bullish e volume discreto; Health Care difensivo con rischio contenuto. Storico neutro (alpha vicino a zero): privo di edge idiosincratico, size prudente, da monitorare per ingresso solo su conferma direzionale."
+    },
+    {
+      "ticker": "KO",
+      "sector": "Consumer Staples",
+      "last_price": 94.58,
+      "prev_close": 94.07,
+      "gap_pct": 0.5421,
+      "premarket_volume": 147253,
+      "trend": "Bullish",
+      "insider_buys": 0,
+      "insider_sells": 10,
+      "insider_buy_usd": 0,
+      "ai_rationale": "Gap piu' ampio del paniere (+0.54%) e trend bullish, ma volume basso e insider selling per 25M$ pesano come segnali di cautela. Consumer Staples a bassa volatilita' rende il target +6% improbabile; inclusione marginale e a bassa convinzione."
+    }
+  ]
+}
