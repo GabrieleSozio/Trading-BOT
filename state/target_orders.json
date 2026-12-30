@@ -1,11 +1,20 @@
 {
-  "generated_at": "2026-12-29T14:31:25+01:00",
-  "session_date": "2026-12-29",
-  "capital_usd": 575.24,
+  "generated_at": "2026-12-30T14:31:37+01:00",
+  "session_date": "2026-12-30",
+  "capital_usd": 662.88,
   "capital_simulated": true,
   "tier": "micro",
   "mode": "swing",
-  "available_usd": 0.0,
-  "free_slots": 0,
-  "orders": []
+  "available_usd": 287.7,
+  "free_slots": 1,
+  "orders": [
+    {
+      "ticker": "NVDA",
+      "sector": "Technology",
+      "action": "buy",
+      "reference_price": 140.03,
+      "target_entry_price": 139.33,
+      "allocated_capital": 198.86
+    }
+  ]
 }
