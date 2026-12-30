@@ -1,7 +1,7 @@
 {
   "session_date": "2026-12-30",
   "opening_balance": 99945.0,
-  "closing_balance": null,
+  "closing_balance": 99939.43,
   "kill_switch_triggered": false,
   "events": [
     {
@@ -28,5 +28,5 @@
       "ticker": "PFE"
     }
   ],
-  "last_tick_at": "2026-12-30T21:45:02+01:00"
+  "last_tick_at": "2026-12-30T21:46:02+01:00"
 }
