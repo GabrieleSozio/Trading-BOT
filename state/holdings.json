@@ -1,11 +1,11 @@
 {
-  "PFE": {
-    "opened_session_date": "2026-12-22"
-  },
   "NVDA": {
     "opened_session_date": "2026-12-30"
   },
   "NFLX": {
+    "opened_session_date": "2026-12-22"
+  },
+  "PFE": {
     "opened_session_date": "2026-12-22"
   }
 }
