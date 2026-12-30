@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:00:42+01:00",
+  "updated_at": "2026-12-30T15:33:06+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1666,6 +1666,21 @@
         "stop": 61.23,
         "target": 66.91,
         "settore": "Communication Services",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-12-30",
+      "opened_at": "2026-12-30T15:33:06+01:00",
+      "decision": "Volume enormemente liquido (~4.4M), trend tech leader, gap modesto ma su titolo con forte momentum strutturale. Liquidita' garantisce esecuzione pulita e tenuta overnight tipicamente solida.",
+      "meta": {
+        "entry": 139.24,
+        "stop": 135.06,
+        "target": 147.59,
+        "settore": "Technology",
         "fascia": "micro",
         "azione": "buy"
       },
