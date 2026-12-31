@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:57:06+01:00",
+  "updated_at": "2026-12-31T17:36:06+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1695,6 +1695,21 @@
         "entry": 95.86,
         "stop": 92.98,
         "target": 101.61,
+        "settore": "Financials",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "HOOD",
+      "date": "2026-12-31",
+      "opened_at": "2026-12-31T17:36:06+01:00",
+      "decision": "Gap moderato +1.76% con il volume pre-market piu' alto del paniere (~630k): coerente con accumulo autentico (non climax), esattamente il pattern che ha reso +5.44% alpha. Storico 1-1 impone conferma di follow-through all'apertura prima dell'ingresso pieno, ma e' tra i migliori per tenuta attesa.",
+      "meta": {
+        "entry": 70.05,
+        "stop": 67.94,
+        "target": 74.25,
         "settore": "Financials",
         "fascia": "micro",
         "azione": "buy"
