@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T14:31:42+01:00",
-  "session_date": "2026-12-30",
-  "source_generated_at": "2026-12-30T14:31:37+01:00",
-  "portfolio_value": 662.85,
+  "generated_at": "2026-12-31T14:31:10+01:00",
+  "session_date": "2026-12-31",
+  "source_generated_at": "2026-12-31T14:31:05+01:00",
+  "portfolio_value": 801.77,
   "capital_simulated": true,
-  "real_equity": 99944.71,
+  "real_equity": 99937.92,
   "tier": "micro",
   "mode": "swing",
   "stop_loss_pct": 0.03,
@@ -18,13 +18,22 @@
   ],
   "orders": [
     {
-      "ticker": "NVDA",
-      "sector": "Technology",
+      "ticker": "HOOD",
+      "sector": "Financials",
       "action": "buy",
-      "target_entry_price": 139.33,
-      "allocated_capital": 198.85,
-      "stop_loss_price": 135.15,
-      "take_profit_price": 147.69
+      "target_entry_price": 69.92,
+      "allocated_capital": 240.53,
+      "stop_loss_price": 67.82,
+      "take_profit_price": 74.12
+    },
+    {
+      "ticker": "COIN",
+      "sector": "Financials",
+      "action": "buy",
+      "target_entry_price": 92.85,
+      "allocated_capital": 240.53,
+      "stop_loss_price": 90.06,
+      "take_profit_price": 98.42
     }
   ]
 }
