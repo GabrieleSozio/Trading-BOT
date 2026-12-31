@@ -1,28 +1,36 @@
 {
-  "generated_at": "2026-12-31T14:31:05+01:00",
+  "generated_at": "2026-12-31T16:45:05+01:00",
   "session_date": "2026-12-31",
-  "capital_usd": 801.85,
+  "capital_usd": 932.36,
   "capital_simulated": true,
   "tier": "micro",
   "mode": "swing",
-  "available_usd": 667.1,
-  "free_slots": 2,
+  "available_usd": 932.36,
+  "free_slots": 3,
   "orders": [
     {
       "ticker": "HOOD",
       "sector": "Financials",
       "action": "buy",
-      "reference_price": 70.27,
-      "target_entry_price": 69.92,
-      "allocated_capital": 240.56
+      "reference_price": 70.42,
+      "target_entry_price": 70.07,
+      "allocated_capital": 279.71
     },
     {
       "ticker": "COIN",
       "sector": "Financials",
       "action": "buy",
-      "reference_price": 93.31,
-      "target_entry_price": 92.85,
-      "allocated_capital": 240.56
+      "reference_price": 96.36,
+      "target_entry_price": 95.88,
+      "allocated_capital": 279.71
+    },
+    {
+      "ticker": "CSX",
+      "sector": "Industrials",
+      "action": "buy",
+      "reference_price": 49.34,
+      "target_entry_price": 49.09,
+      "allocated_capital": 279.71
     }
   ]
 }

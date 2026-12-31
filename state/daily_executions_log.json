@@ -1,32 +1,8 @@
 {
-  "session_date": "2026-12-30",
-  "opening_balance": 99945.0,
-  "closing_balance": 99939.69,
+  "session_date": "2026-12-31",
+  "opening_balance": 99938.52,
+  "closing_balance": null,
   "kill_switch_triggered": false,
-  "events": [
-    {
-      "ts": "2026-12-30T15:33:06+01:00",
-      "type": "ORDER_SUBMITTED",
-      "ticker": "NVDA",
-      "alpaca_order_id": "37460c26-0a9e-4fef-99ec-1a89cde9b609",
-      "qty": 1,
-      "entry": 139.24,
-      "stop_loss": 135.06,
-      "take_profit": 147.59,
-      "tif": "gtc"
-    },
-    {
-      "ts": "2026-12-30T21:45:11+01:00",
-      "type": "LIQUIDATE_ALL",
-      "reason": "max_hold_days 5",
-      "ticker": "NFLX"
-    },
-    {
-      "ts": "2026-12-30T21:45:18+01:00",
-      "type": "LIQUIDATE_ALL",
-      "reason": "max_hold_days 5",
-      "ticker": "PFE"
-    }
-  ],
-  "last_tick_at": "2026-12-30T21:59:01+01:00"
+  "events": [],
+  "last_tick_at": "2026-12-31T16:44:02+01:00"
 }
