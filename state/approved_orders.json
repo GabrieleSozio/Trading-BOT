@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T14:31:10+01:00",
+  "generated_at": "2026-12-31T16:47:03+01:00",
   "session_date": "2026-12-31",
-  "source_generated_at": "2026-12-31T14:31:05+01:00",
-  "portfolio_value": 801.77,
+  "source_generated_at": "2026-12-31T16:45:05+01:00",
+  "portfolio_value": 932.36,
   "capital_simulated": true,
-  "real_equity": 99937.92,
+  "real_equity": 99938.27,
   "tier": "micro",
   "mode": "swing",
   "stop_loss_pct": 0.03,
@@ -21,19 +21,28 @@
       "ticker": "HOOD",
       "sector": "Financials",
       "action": "buy",
-      "target_entry_price": 69.92,
-      "allocated_capital": 240.53,
-      "stop_loss_price": 67.82,
-      "take_profit_price": 74.12
+      "target_entry_price": 70.07,
+      "allocated_capital": 279.71,
+      "stop_loss_price": 67.97,
+      "take_profit_price": 74.27
     },
     {
       "ticker": "COIN",
       "sector": "Financials",
       "action": "buy",
-      "target_entry_price": 92.85,
-      "allocated_capital": 240.53,
-      "stop_loss_price": 90.06,
-      "take_profit_price": 98.42
+      "target_entry_price": 95.88,
+      "allocated_capital": 279.71,
+      "stop_loss_price": 93.0,
+      "take_profit_price": 101.63
+    },
+    {
+      "ticker": "CSX",
+      "sector": "Industrials",
+      "action": "buy",
+      "target_entry_price": 49.09,
+      "allocated_capital": 279.71,
+      "stop_loss_price": 47.62,
+      "take_profit_price": 52.04
     }
   ]
 }
