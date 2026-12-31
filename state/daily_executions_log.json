@@ -25,7 +25,18 @@
       "stop_loss": 67.94,
       "take_profit": 74.25,
       "tif": "gtc"
+    },
+    {
+      "ts": "2026-12-31T18:38:06+01:00",
+      "type": "ORDER_SUBMITTED",
+      "ticker": "CSX",
+      "alpaca_order_id": "e8b2e3b8-3e73-40d1-9293-98171f566d76",
+      "qty": 5,
+      "entry": 49.08,
+      "stop_loss": 47.61,
+      "take_profit": 52.02,
+      "tif": "gtc"
     }
   ],
-  "last_tick_at": "2026-12-31T17:36:01+01:00"
+  "last_tick_at": "2026-12-31T18:38:02+01:00"
 }

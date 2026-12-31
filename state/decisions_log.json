@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:36:06+01:00",
+  "updated_at": "2026-12-31T18:38:07+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1711,6 +1711,21 @@
         "stop": 67.94,
         "target": 74.25,
         "settore": "Financials",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "CSX",
+      "date": "2026-12-31",
+      "opened_at": "2026-12-31T18:38:07+01:00",
+      "decision": "Terzo per esclusione: trend bullish negli Industrials, settore stabile per hold overnight. Debolezza netta: gap quasi nullo (+0.14%) e volume pre-market 0, quindi edge non confermato; entrata solo con conferma di volume e tenuta sopra l'apertura, altrimenti preferibile restare a 2 posizioni.",
+      "meta": {
+        "entry": 49.08,
+        "stop": 47.61,
+        "target": 52.02,
+        "settore": "Industrials",
         "fascia": "micro",
         "azione": "buy"
       },
