@@ -3,6 +3,18 @@
   "opening_balance": 99938.52,
   "closing_balance": null,
   "kill_switch_triggered": false,
-  "events": [],
-  "last_tick_at": "2026-12-31T16:46:02+01:00"
+  "events": [
+    {
+      "ts": "2026-12-31T16:57:06+01:00",
+      "type": "ORDER_SUBMITTED",
+      "ticker": "COIN",
+      "alpaca_order_id": "aa242d11-1035-48d5-8297-c2dd75150efb",
+      "qty": 2,
+      "entry": 95.86,
+      "stop_loss": 92.98,
+      "take_profit": 101.61,
+      "tif": "gtc"
+    }
+  ],
+  "last_tick_at": "2026-12-31T16:57:02+01:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:33:06+01:00",
+  "updated_at": "2026-12-31T16:57:06+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1681,6 +1681,21 @@
         "stop": 135.06,
         "target": 147.59,
         "settore": "Technology",
+        "fascia": "micro",
+        "azione": "buy"
+      },
+      "status": "in_sospeso"
+    },
+    {
+      "ticker": "COIN",
+      "date": "2026-12-31",
+      "opened_at": "2026-12-31T16:57:06+01:00",
+      "decision": "Gap forte +3.76% con volume pre-market solido (~429k) e trend deciso: allineamento gap+volume+trend che lo storico ha premiato a +2.27R/target. Setup di prosecuzione multi-day di qualita', dimensionabile al 30%. Catalizzatore crypto plausibile ma da trattare come ipotesi non confermata.",
+      "meta": {
+        "entry": 95.86,
+        "stop": 92.98,
+        "target": 101.61,
+        "settore": "Financials",
         "fascia": "micro",
         "azione": "buy"
       },
