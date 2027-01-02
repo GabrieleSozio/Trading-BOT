@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:38:07+01:00",
+  "updated_at": "2027-01-02T10:00:38+01:00",
   "entries": [
     {
       "ticker": "SOFI",
@@ -1639,7 +1639,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": -1.76,
+        "pl_usd": -5.12,
+        "r_multiple": -0.59,
+        "alpha_pct": -2.41,
+        "benchmark_pct": 0.65,
+        "closed_by": "chiusura manuale"
+      },
+      "lesson": "La direzione era sbagliata: alpha a -2.41% contro un indice positivo, quindi il trade non ha solo perso in assoluto ma ha sottoperformato il mercato che saliva. Ha ceduto la tesi centrale del gap forte con volume: il +3.59% pre-market con 1.9M di partecipazione non ha protetto dal gap-fill che temevo di evitare, segno che volume elevato e trend rialzista su mega-cap non bastano a sostenere un gap gia' esteso in apertura. La parte regge solo come scelta di liquidita' e struttura (meno rischio su nome sottile), ma l'ingresso su un gap gia' maturo era caro. Lezione: su gap sopra il 3% non entrare all'apertura sul momentum, ma attendere conferma di tenuta del primo range o ridurre size, perche' ",
+      "closed_at": "2027-01-02T10:00:19+01:00"
     },
     {
       "ticker": "PFE",
@@ -1654,7 +1664,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": 1.34,
+        "pl_usd": 2.45,
+        "r_multiple": 0.44,
+        "alpha_pct": 1.22,
+        "benchmark_pct": 0.12,
+        "closed_by": "chiusura manuale"
+      },
+      "lesson": "La direzione era corretta: +1.22% di alpha con solo +0.44R di rischio conferma che il segnale gap+volume aveva valore reale questa volta. Ha tenuto l'intuizione di distinguere questo gap piu' ampio dai falsi segnali precedenti e di condizionare l'ingresso alla tenuta sopra apertura; ha ceduto invece la scelta di size ridotta, che ha lasciato sul tavolo parte del rendimento a fronte di un rischio ben contenuto. Lezione: quando un setup storicamente misto mostra una rottura quantitativamente superiore ai falsi precedenti e conferma la tenuta intraday, la cautela va espressa nella regola di ingresso, non nel dimezzare la size.",
+      "closed_at": "2027-01-02T10:00:25+01:00"
     },
     {
       "ticker": "NFLX",
@@ -1669,7 +1689,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": -1.11,
+        "pl_usd": -2.1,
+        "r_multiple": -0.37,
+        "alpha_pct": -1.23,
+        "benchmark_pct": 0.12,
+        "closed_by": "chiusura manuale"
+      },
+      "lesson": "La direzione era sbagliata: alpha -1.23% contro un indice sostanzialmente piatto, quindi non e' stata sfortuna ma una lettura errata del setup. Ha tenuto l'identificazione della liquidita' (volume 2.6M reale), ma ha ceduto l'assunto centrale che gap +0.57% con volume implicasse continuazione overnight; la partecipazione elevata al gap era piu' compatibile con esaurimento che con prosecuzione. La lezione: il volume alto su un gap moderato non conferma il trend, va distinto se arriva in accumulo verso i massimi o in distribuzione sul gap stesso, e la chiusura manuale conferma che mancava un livello di invalidazione predefinito.",
+      "closed_at": "2027-01-02T10:00:32+01:00"
     },
     {
       "ticker": "NVDA",
@@ -1684,7 +1714,17 @@
         "fascia": "micro",
         "azione": "buy"
       },
-      "status": "in_sospeso"
+      "status": "chiusa",
+      "outcome": {
+        "pl_pct": -3.17,
+        "pl_usd": -4.42,
+        "r_multiple": -1.0,
+        "alpha_pct": -2.32,
+        "benchmark_pct": -0.85,
+        "closed_by": "stop"
+      },
+      "lesson": "La direzione era sbagliata: alpha a -2.32% conferma che non ho semplicemente subito un mercato debole ma ho sottoperformato l'indice, quindi la tesi era viziata, non solo sfortunata. Ha tenuto l'idea che la liquidita' garantisse esecuzione pulita, ma ha ceduto l'assunto centrale: 'momentum strutturale' e 'tenuta overnight solida' erano narrazioni qualitative senza un trigger misurabile, e il gap modesto su cui mi basavo non aveva forza sufficiente a sostenere il movimento. La lezione concreta: non entrare su un gap 'modesto' giustificandolo col momentum strutturale del leader; richiedere una soglia di estensione del gap e una conferma di volume direzionale nei primi minuti prima di impegnare",
+      "closed_at": "2027-01-02T10:00:38+01:00"
     },
     {
       "ticker": "COIN",
